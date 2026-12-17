@@ -1,6 +1,12 @@
 # Moser group published datasets
 Overview of published dataset by the moser group. This list is non-exhaustive and focuses on our published datasets and not our research paper publications. 
 
+--
+## 2026
+> **Toroidal topology of grid-cell activity precedes spatial navigation during development**  
+> Matteo Guardamagna, Erik Hermansen, Jordan Carpenter, Christine M. Lykken, Benjamin A. Dunn, Edvard I. Moser,May-Britt Moser  
+> DATA: eBrains: https://doi.org/10.25493/CAD7-B9U  
+
 ---
 ## 2025
 
